@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:52:10.003Z",
+  "generated_at": "2026-11-29T21:33:15.116Z",
   "chain_id": 42161,
   "pool_id": "0xec6e37b2d66aa5ef5a9fc296b4da3474b121f512428dd425a51c6424955fc5eb",
   "provider": "Uniswap",
   "source_url": "https://app.uniswap.org/explore/pools/arbitrum/0xec6e37b2d66aa5ef5a9fc296b4da3474b121f512428dd425a51c6424955fc5eb?chart=price",
   "status": "ok",
   "market": {
-    "price_usd": 447.34676450323246,
-    "price_usdc": 447.34676450323246,
-    "liquidity_usd": 6695276.143187307,
-    "volume_24h": 4186307.837697,
-    "change_24h_pct": -39.96803551910892,
-    "change_7d_pct": -35.1116640665574
+    "price_usd": 446.92534602313447,
+    "price_usdc": 446.92534602313447,
+    "liquidity_usd": 6692151.918718217,
+    "volume_24h": 4195694.073793,
+    "change_24h_pct": -40.04902834931904,
+    "change_7d_pct": -35.158730809374916
   },
   "price_history": [
     {
@@ -1806,22 +1806,22 @@
     },
     "DAY": {
       "status": "ok",
-      "from": "2026-11-28T20:50:00.000Z",
-      "to": "2026-11-29T20:40:00.000Z",
+      "from": "2026-11-28T21:30:00.000Z",
+      "to": "2026-11-29T21:20:00.000Z",
       "points": 144,
       "change_window": {
-        "from": "2026-11-28T20:50:00.000Z",
-        "to": "2026-11-29T20:40:00.000Z"
+        "from": "2026-11-28T21:30:00.000Z",
+        "to": "2026-11-29T21:20:00.000Z"
       }
     },
     "WEEK": {
       "status": "ok",
-      "from": "2026-11-22T21:00:00.000Z",
-      "to": "2026-11-29T20:00:00.000Z",
+      "from": "2026-11-22T22:00:00.000Z",
+      "to": "2026-11-29T21:00:00.000Z",
       "points": 168,
       "change_window": {
-        "from": "2026-11-22T21:00:00.000Z",
-        "to": "2026-11-29T20:00:00.000Z"
+        "from": "2026-11-22T22:00:00.000Z",
+        "to": "2026-11-29T21:00:00.000Z"
       }
     },
     "MAX": {
