@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T14:41:39.438Z",
-  "date_bj": "2026-11-30",
-  "status": "partial",
+  "generated_at": "2026-12-01T04:27:06.202Z",
+  "date_bj": "2026-12-01",
+  "status": "ok",
   "blocks": {
-    "from": 528581027,
-    "to": 528870456,
-    "from_ts": "2026-11-29T14:33:29.000Z",
-    "to_ts": "2026-11-30T14:33:29.000Z",
-    "requested_from_ts": "2026-11-29T14:33:29.000Z",
-    "hash": "0x01ca5bae8e6510e130a16593d42bfb8e5de6bca6da236621487432ae9a9f6510",
-    "from_7d": 526832406,
-    "baseline_24h": 528581026,
-    "baseline_7d": 526832405,
-    "baseline_24h_ts": "2026-11-29T14:33:28.000Z",
-    "baseline_7d_ts": "2026-11-23T14:33:28.000Z"
+    "from": 528745782,
+    "to": 529045718,
+    "from_ts": "2026-11-30T04:24:22.000Z",
+    "to_ts": "2026-12-01T04:24:22.000Z",
+    "requested_from_ts": "2026-11-30T04:24:22.000Z",
+    "hash": "0xc358ba3368918670011025780ca2c6f9a62b9caf7951de407c5e8deb5542d5c3",
+    "from_7d": 527014824,
+    "baseline_24h": 528745781,
+    "baseline_7d": 527014823,
+    "baseline_24h_ts": "2026-11-30T04:24:21.000Z",
+    "baseline_7d_ts": "2026-11-24T04:24:21.000Z"
   },
   "market": {
-    "price_usd": 441.96158329832065,
-    "price_usdc": 441.96158329832065,
-    "change_24h_pct": -1.5417965884365725,
-    "change_7d_pct": -37.08367633441584,
-    "volume_24h": 353466.272236,
-    "liquidity_usd": 6655229.106576476,
-    "buys": 871,
-    "sells": 873,
+    "price_usd": 421.6175950352224,
+    "price_usdc": 421.6175950352224,
+    "change_24h_pct": -4.6615019923577865,
+    "change_7d_pct": -40.31296010937727,
+    "volume_24h": 673962.686155,
+    "liquidity_usd": 6501410.929629838,
+    "buys": 1233,
+    "sells": 1236,
     "buyers": null,
     "sellers": null,
-    "buy_usdc": 161620.84212100005,
-    "sell_usdc": 191636.64519800004,
-    "sell_buy_amount_ratio": 1.1857174030471156
+    "buy_usdc": 292024.5964870003,
+    "sell_usdc": 381974.7532230003,
+    "sell_buy_amount_ratio": 1.3080225358345945
   },
   "pool": {
-    "liquidity_usd": 6655229.106576476,
-    "usdc_reserve": 3357253.32653,
-    "dory_reserve": 7462.129204837976,
-    "swap_net_usdc": -30015.803076999924,
-    "swap_net_dory": 75.32668427566088,
+    "liquidity_usd": 6501410.929629838,
+    "usdc_reserve": 3271051.057331,
+    "dory_reserve": 7661.824151334338,
+    "swap_net_usdc": -89950.15673599995,
+    "swap_net_dory": 223.6184236257331,
     "key": {
       "currency0": "0x33b49f2264e85bb124d2730dc180182717d436ae",
       "currency1": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
@@ -48,103 +48,107 @@
       "block": 377333322
     },
     "state_view": {
-      "sqrt_price_x96": "1665604341221568015577063",
-      "tick": -215409,
+      "sqrt_price_x96": "1626817917735464760866130",
+      "tick": -215881,
       "protocol_fee": 0,
       "lp_fee": 10000,
-      "price_usdc_per_dory": 441.96158329832065,
+      "price_usdc_per_dory": 421.6175950352224,
       "active_liquidity": "176083453419449038",
-      "virtual_dory": 8375.79977328673,
-      "virtual_usdc": 3701781.729191518,
-      "virtual_equivalent_tvl_usdc": 7403563.458383036,
+      "virtual_dory": 8575.494719783092,
+      "virtual_usdc": 3615579.4599921955,
+      "virtual_equivalent_tvl_usdc": 7231158.919984391,
       "virtual_semantics": "Local constant-active-L virtual reserves, not fee-excluded principal, withdrawable funds or treasury backing; crossing ticks requires a new liquidity curve.",
       "address": "0x76fd297e2d437cd7f76d50f01afe6160f86e9990",
-      "block": 528870456,
-      "block_hash": "0x01ca5bae8e6510e130a16593d42bfb8e5de6bca6da236621487432ae9a9f6510"
+      "block": 529045718,
+      "block_hash": "0xc358ba3368918670011025780ca2c6f9a62b9caf7951de407c5e8deb5542d5c3"
     },
     "lp_activity": {
-      "add_events": 12,
-      "remove_events": 14,
-      "zero_delta_events": 1,
-      "total_events": 27,
-      "transactions": 27,
-      "position_manager_events": 27,
+      "add_events": 0,
+      "remove_events": 0,
+      "zero_delta_events": 0,
+      "total_events": 0,
+      "transactions": 0,
+      "position_manager_events": 0,
       "single_withdrawal_pct": null,
       "lp_owner": null,
       "automation_status": "unverified",
       "note": "Event sender is a routing contract, not proof of NFT ownership or automated operation; no withdrawal value percentage inferred from liquidityDelta."
     },
     "core_principal": {
-      "dory_reserve": 7462.129204837976,
-      "usdc_reserve": 3357253.32653,
+      "dory_reserve": 7661.824151334338,
+      "usdc_reserve": 3271051.057331,
       "has_custom_accounting": false,
       "hook_stats_status": 1,
       "semantics": "fee-excluded core liquidity principal; excludes fees, donations and hook-held assets",
-      "block": 528870456,
-      "block_hash": "0x01ca5bae8e6510e130a16593d42bfb8e5de6bca6da236621487432ae9a9f6510",
-      "lens_l1_block": 26528716,
+      "block": 529045718,
+      "block_hash": "0xc358ba3368918670011025780ca2c6f9a62b9caf7951de407c5e8deb5542d5c3",
+      "lens_l1_block": 26532855,
       "lens": "0x0000001b173c3bbf3984d417d8614e3eed34865b"
     },
-    "usdc_change_24h": -31634.01235600002,
-    "dory_change_24h": 70.96545421132214,
+    "usdc_change_24h": -92870.40392500022,
+    "dory_change_24h": 214.7554066275925,
     "baseline_24h": {
-      "dory_reserve": 7391.163750626654,
-      "usdc_reserve": 3388887.338886,
+      "dory_reserve": 7447.068744706746,
+      "usdc_reserve": 3363921.461256,
       "has_custom_accounting": false,
       "hook_stats_status": 1,
       "semantics": "fee-excluded core liquidity principal; excludes fees, donations and hook-held assets",
-      "block": 528581026,
-      "block_hash": "0xa0983cc015663797ebaca36ba44a8e10052d4e48b31e30ec7f060bc79ed41c2b",
-      "lens_l1_block": 26521535,
+      "block": 528745781,
+      "block_hash": "0x3fd454abef5ddf8dc6ff2098659d846b65ed702b6c47614bc093be4a790ed4fc",
+      "lens_l1_block": 26525676,
       "lens": "0x0000001b173c3bbf3984d417d8614e3eed34865b"
     }
   },
   "supply": {
-    "total_supply": 297169.35610398726,
-    "change_24h": -144623.8469793061,
-    "change_7d": -227994.0237159929,
-    "minted_24h": 374.2628223270185,
-    "minted_7d": 2637.181775175707,
-    "baseline_24h": 441793.2030832934,
-    "baseline_7d": 525163.3798199801,
-    "event_discrepancy_24h": 4.94765117764473e-10,
-    "event_discrepancy_7d": 2.9103830456733704e-11
+    "total_supply": 297148.7427838301,
+    "change_24h": -38274.36144622545,
+    "change_7d": -226945.28959625697,
+    "minted_24h": 479.66482196283687,
+    "minted_7d": 2850.463676969974,
+    "baseline_7d": 524094.03238008707,
+    "baseline_24h": 335423.1042300555,
+    "event_discrepancy_24h": 0,
+    "event_discrepancy_7d": -2.9103830456733704e-11
   },
   "holders": {
-    "count": 30610,
+    "count": 29802,
     "status": "indexed",
-    "as_of": "2026-11-30T14:33:35.273Z",
+    "as_of": "2026-12-01T04:24:28.159Z",
     "source": "https://arbitrum.blockscout.com/api/v2/tokens/0x33b49f2264e85bb124d2730dc180182717d436ae",
     "timing": "retrieval time; indexer does not expose an exact indexed block or update timestamp",
     "retrieval_source": "https://api.blockscout.com/42161/api/v2/tokens/0x33b49f2264e85bb124d2730dc180182717d436ae"
   },
   "zero_burn": {
-    "total_dory": 144998.10980163264,
-    "transactions": 7680,
+    "total_dory": 38754.02626818829,
+    "transactions": 1794,
     "categories": {
       "sell_swap": {
-        "dory": null,
-        "txs": null
+        "dory": 115.98071606360664,
+        "txs": 317
       },
       "buy_swap": {
-        "dory": null,
-        "txs": null
+        "dory": 20.338197542861455,
+        "txs": 95
       },
       "direct_transfer": {
-        "dory": null,
-        "txs": null
+        "dory": 0,
+        "txs": 0
+      },
+      "explicit_pending_call": {
+        "dory": 1957.8260845336777,
+        "txs": 464
+      },
+      "other": {
+        "dory": 36659.88127004813,
+        "txs": 918
       },
       "pending_burn": {
         "dory": null,
         "txs": null
-      },
-      "other": {
-        "dory": null,
-        "txs": null
       }
     },
-    "total_7d": 230631.20549116857,
-    "transactions_7d": 17303
+    "total_7d": 229795.753273227,
+    "transactions_7d": 17578
   },
   "x9c_dead_burn": {
     "total_dory": 0,
@@ -154,19 +158,53 @@
     "absorption_24h_pct": 0,
     "verification": "original TicketMinted + matching ERC721 mint + exact payer→dEaD transfer; splits excluded"
   },
-  "mining_routed": null,
+  "mining_routed": {
+    "tier_5000": {
+      "matches": 0,
+      "wallets": 0,
+      "cash_usdc": 0,
+      "dory_proceeds_usdc": 0
+    },
+    "tier_10000": {
+      "matches": 0,
+      "wallets": 0,
+      "cash_usdc": 0,
+      "dory_proceeds_usdc": 0
+    }
+  },
   "distribution_705b": {
     "address": "0x0135f06fbb34cad4a4c0a321efe964b38d2c705b",
-    "balance_dory": null,
-    "day": null,
-    "week": null
+    "balance_dory": 2630.2147974156655,
+    "day": {
+      "incoming_dory": 62306.00291868758,
+      "matched_pairs": 14186,
+      "matched_transactions": 1794,
+      "matched_wallets": 13845,
+      "matched_zero_dory": 38754.02626818829,
+      "matched_receiver_dory": 4306.002918687587,
+      "matched_total_dory": 43060.02918687588,
+      "unmatched_incoming_dory": 57999.99999999999
+    },
+    "week": {
+      "incoming_dory": 83532.861474803,
+      "matched_pairs": 29975,
+      "matched_transactions": 17578,
+      "matched_wallets": 27604,
+      "matched_zero_dory": 229795.75327322696,
+      "matched_receiver_dory": 25532.861474802998,
+      "matched_total_dory": 255328.61474802997,
+      "unmatched_incoming_dory": 57999.99999999999
+    },
+    "block": 529045718,
+    "block_hash": "0xc358ba3368918670011025780ca2c6f9a62b9caf7951de407c5e8deb5542d5c3",
+    "semantics": "DORY Transfer inflows; one Zero and one 705B leg in the same transaction from the same sender, 90/10 with integer rounding. Overlay only; not mining/NFT attribution or full Pending detection."
   },
   "pool_candidates": {
     "candidate_pools": 0,
     "candidate_usdc": 0,
     "transactions": 0,
     "max_usdc": 0,
-    "same_tx_roundtrips_excluded": 867,
+    "same_tx_roundtrips_excluded": 1227,
     "examples": [],
     "rule": "Aggregate BUY per transaction; exclude same-transaction BUY+SELL; 5000 USDC multiples ±8%. candidate_pools counts amount-size units, not mining positions or users. Participation has no minimum amount; this filter is not total mining capital."
   },
@@ -1959,6 +1997,10 @@
     {
       "t": 1795996800000,
       "p": 445.8808773567952
+    },
+    {
+      "t": 1796083200000,
+      "p": 435.3181720488164
     }
   ],
   "sources": {
@@ -1971,132 +2013,115 @@
     "price_history": {
       "status": "ok",
       "from": "2025-09-10T00:00:00.000Z",
-      "to": "2026-11-30T00:00:00.000Z",
-      "points": 447
+      "to": "2026-12-01T00:00:00.000Z",
+      "points": 448
     },
     "market_day": {
       "status": "ok",
-      "from": "2026-11-29T14:40:00.000Z",
-      "to": "2026-11-30T14:30:00.000Z",
+      "from": "2026-11-30T04:30:00.000Z",
+      "to": "2026-12-01T04:20:00.000Z",
       "points": 144,
       "change_window": {
-        "from": "2026-11-29T14:40:00.000Z",
-        "to": "2026-11-30T14:30:00.000Z"
+        "from": "2026-11-30T04:30:00.000Z",
+        "to": "2026-12-01T04:20:00.000Z"
       }
     },
     "market_week": {
       "status": "ok",
-      "from": "2026-11-23T15:00:00.000Z",
-      "to": "2026-11-30T14:00:00.000Z",
+      "from": "2026-11-24T05:00:00.000Z",
+      "to": "2026-12-01T04:00:00.000Z",
       "points": 168,
       "change_window": {
-        "from": "2026-11-23T15:00:00.000Z",
-        "to": "2026-11-30T14:00:00.000Z"
+        "from": "2026-11-24T05:00:00.000Z",
+        "to": "2026-12-01T04:00:00.000Z"
       }
     },
     "market": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:33:30.947Z"
+      "collected_at": "2026-12-01T04:24:23.742Z"
     },
     "chain_window": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:33:34.936Z"
+      "collected_at": "2026-12-01T04:24:27.870Z"
     },
     "holders": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:33:35.273Z"
+      "collected_at": "2026-12-01T04:24:28.159Z"
     },
     "pool_key": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:33:35.964Z"
+      "collected_at": "2026-12-01T04:24:28.790Z"
     },
     "pool_state": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:33:36.387Z"
+      "collected_at": "2026-12-01T04:24:29.212Z"
     },
     "lp_activity": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:33:37.511Z"
+      "collected_at": "2026-12-01T04:24:30.475Z"
     },
     "pool_reserves": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:33:37.998Z"
+      "collected_at": "2026-12-01T04:24:30.936Z"
     },
     "pool_reserves_24h": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:33:38.608Z"
+      "collected_at": "2026-12-01T04:24:31.828Z"
     },
     "swaps": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:33:53.919Z"
-    },
-    "supply_24h": {
-      "status": "ok",
-      "collected_at": "2026-11-30T14:33:54.511Z"
+      "collected_at": "2026-12-01T04:24:47.333Z"
     },
     "supply_7d": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:33:54.526Z"
+      "collected_at": "2026-12-01T04:24:47.932Z"
+    },
+    "supply_24h": {
+      "status": "ok",
+      "collected_at": "2026-12-01T04:24:47.939Z"
     },
     "supply": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:33:54.526Z"
+      "collected_at": "2026-12-01T04:24:47.940Z"
     },
     "x9c_mint": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:34:24.232Z"
-    },
-    "mint_emissions": {
-      "status": "ok",
-      "collected_at": "2026-11-30T14:36:05.856Z"
+      "collected_at": "2026-12-01T04:25:20.491Z"
     },
     "zero_burn_categories": {
-      "status": "failed",
-      "error": "Collection request/time budget exhausted"
+      "status": "ok",
+      "collected_at": "2026-12-01T04:26:13.777Z"
     },
     "zero_burn": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:41:39.186Z"
+      "collected_at": "2026-12-01T04:26:13.777Z"
+    },
+    "mint_emissions": {
+      "status": "ok",
+      "collected_at": "2026-12-01T04:26:51.982Z"
     },
     "distribution_705b_balance": {
-      "status": "failed",
-      "error": "Collection request/time budget exhausted"
+      "status": "ok",
+      "collected_at": "2026-12-01T04:26:52.152Z"
     },
     "distribution_705b": {
-      "status": "failed",
-      "error": "Collection request/time budget exhausted"
+      "status": "ok",
+      "collected_at": "2026-12-01T04:27:05.936Z"
     },
     "mining_routed": {
-      "status": "unverified",
-      "reason": "Complete Swap and 90/10 Transfer windows are required"
+      "status": "ok",
+      "collected_at": "2026-12-01T04:27:06.127Z"
     },
     "supply_event_reconciliation": {
       "status": "ok",
-      "collected_at": "2026-11-30T14:41:39.438Z"
+      "collected_at": "2026-12-01T04:27:06.127Z"
     },
     "chain_consistency": {
-      "status": "failed",
-      "error": "Collection request/time budget exhausted"
+      "status": "ok",
+      "collected_at": "2026-12-01T04:27:06.202Z"
     }
   },
-  "errors": [
-    {
-      "source": "zero_burn_categories",
-      "message": "Collection request/time budget exhausted"
-    },
-    {
-      "source": "distribution_705b_balance",
-      "message": "Collection request/time budget exhausted"
-    },
-    {
-      "source": "distribution_705b",
-      "message": "Collection request/time budget exhausted"
-    },
-    {
-      "source": "chain_consistency",
-      "message": "Collection request/time budget exhausted"
-    }
-  ],
+  "errors": [],
   "notes": [
     "Zero Address DORY Transfer and X9C Mint→dEaD are separate metrics.",
     "Zero Address Transfer alone does not prove an equal reduction in totalSupply; no supply reconciliation is inferred.",
@@ -2109,13 +2134,13 @@
   "market_source": {
     "provider": "Uniswap",
     "source_url": "https://app.uniswap.org/explore/pools/arbitrum/0xec6e37b2d66aa5ef5a9fc296b4da3474b121f512428dd425a51c6424955fc5eb?chart=price",
-    "generated_at": "2026-11-30T14:33:30.947Z"
+    "generated_at": "2026-12-01T04:24:23.742Z"
   },
   "monitoring": {
     "rules_version": "2026-11-09-x9-terminal",
-    "generated_at": "2026-11-30T14:41:39.438Z",
+    "generated_at": "2026-12-01T04:27:06.202Z",
     "fresh": true,
-    "chain_flow_status": "unverified",
+    "chain_flow_status": "ok",
     "business_status": "evidence_incomplete",
     "app_policy": {
       "sell_mode": "power_reinvestment",
@@ -2126,35 +2151,53 @@
     },
     "flow": {
       "day": {
-        "status": "unverified",
-        "minted": null,
-        "zero_transfer": null,
-        "event_net": null,
-        "supply_change": null,
-        "zero_cover_pct": null,
-        "discrepancy": null
+        "status": "ok",
+        "minted": 479.66482196283687,
+        "zero_transfer": 38754.02626818829,
+        "event_net": -38274.36144622545,
+        "supply_change": -38274.36144622545,
+        "zero_cover_pct": 8079.397215247703,
+        "discrepancy": 0
       },
       "week": {
-        "status": "unverified",
-        "minted": null,
-        "zero_transfer": null,
-        "event_net": null,
-        "supply_change": null,
-        "zero_cover_pct": null,
-        "discrepancy": null
+        "status": "ok",
+        "minted": 2850.463676969974,
+        "zero_transfer": 229795.753273227,
+        "event_net": -226945.289596257,
+        "supply_change": -226945.28959625697,
+        "zero_cover_pct": 8061.697299630161,
+        "discrepancy": -2.9103830456733704e-11
       },
-      "x9c_dead_24h": null,
-      "unknown_burn_24h": null,
-      "unknown_burn_pct": null
+      "x9c_dead_24h": 0,
+      "unknown_burn_24h": 36659.88127004813,
+      "unknown_burn_pct": 94.59631630621264
     },
     "distribution": {
       "address": "0x0135f06fbb34cad4a4c0a321efe964b38d2c705b",
-      "balance_dory": null,
+      "balance_dory": 2630.2147974156655,
       "day": {
-        "status": "unverified"
+        "incoming_dory": 62306.00291868758,
+        "matched_pairs": 14186,
+        "matched_transactions": 1794,
+        "matched_wallets": 13845,
+        "matched_zero_dory": 38754.02626818829,
+        "matched_receiver_dory": 4306.002918687587,
+        "matched_total_dory": 43060.02918687588,
+        "unmatched_incoming_dory": 57999.99999999999,
+        "status": "ok",
+        "zero_share_pct": 100
       },
       "week": {
-        "status": "unverified"
+        "incoming_dory": 83532.861474803,
+        "matched_pairs": 29975,
+        "matched_transactions": 17578,
+        "matched_wallets": 27604,
+        "matched_zero_dory": 229795.75327322696,
+        "matched_receiver_dory": 25532.861474802998,
+        "matched_total_dory": 255328.61474802997,
+        "unmatched_incoming_dory": 57999.99999999999,
+        "status": "ok",
+        "zero_share_pct": 99.99999999999999
       }
     },
     "required_evidence": [
@@ -2240,29 +2283,29 @@
     ]
   },
   "diagnostics": {
-    "requests": 2400,
+    "requests": 620,
     "max_requests": 2400,
     "rpc_provider": "configured RPC",
     "pinned_reads": [
       {
         "provider": "configured RPC",
-        "block": 528870456,
-        "hash": "0x01ca5bae8e6510e130a16593d42bfb8e5de6bca6da236621487432ae9a9f6510"
+        "block": 529045718,
+        "hash": "0xc358ba3368918670011025780ca2c6f9a62b9caf7951de407c5e8deb5542d5c3"
       },
       {
         "provider": "arbitrum-one-rpc.publicnode.com",
-        "block": 528870456,
-        "hash": "0x01ca5bae8e6510e130a16593d42bfb8e5de6bca6da236621487432ae9a9f6510"
+        "block": 529045718,
+        "hash": "0xc358ba3368918670011025780ca2c6f9a62b9caf7951de407c5e8deb5542d5c3"
       },
       {
         "provider": "arbitrum-one.public.blastapi.io",
-        "block": 528581026,
-        "hash": "0xa0983cc015663797ebaca36ba44a8e10052d4e48b31e30ec7f060bc79ed41c2b"
+        "block": 528745781,
+        "hash": "0x3fd454abef5ddf8dc6ff2098659d846b65ed702b6c47614bc093be4a790ed4fc"
       },
       {
         "provider": "arbitrum-one.public.blastapi.io",
-        "block": 526832405,
-        "hash": "0xa4962392e0b67d72cf14748a6024a34135f8465773af1d8f7eb5999d466f34bc"
+        "block": 527014823,
+        "hash": "0x17b661db421b8eb58b0a1a0bbed63f4cfc2fb59b5bdbf2a69b647a211755e78a"
       }
     ]
   }
