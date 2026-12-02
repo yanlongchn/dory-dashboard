@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T14:14:59.302Z",
+  "generated_at": "2026-12-02T14:35:10.159Z",
   "chain_id": 42161,
   "pool_id": "0xec6e37b2d66aa5ef5a9fc296b4da3474b121f512428dd425a51c6424955fc5eb",
   "provider": "Uniswap",
   "source_url": "https://app.uniswap.org/explore/pools/arbitrum/0xec6e37b2d66aa5ef5a9fc296b4da3474b121f512428dd425a51c6424955fc5eb?chart=price",
   "status": "ok",
   "market": {
-    "price_usd": 353.5179113856059,
-    "price_usdc": 353.5179113856059,
-    "liquidity_usd": 5889834.629899757,
-    "volume_24h": 821043.488983,
+    "price_usd": 353.1051255976809,
+    "price_usdc": 353.1051255976809,
+    "liquidity_usd": 5886384.812455464,
+    "volume_24h": 814020.989926,
     "change_24h_pct": -10.115817462990407,
     "change_7d_pct": -51.25005634537825
   },
