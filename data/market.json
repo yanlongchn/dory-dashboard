@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T04:42:47.517Z",
+  "generated_at": "2026-12-03T05:33:33.004Z",
   "chain_id": 42161,
   "pool_id": "0xec6e37b2d66aa5ef5a9fc296b4da3474b121f512428dd425a51c6424955fc5eb",
   "provider": "Uniswap",
   "source_url": "https://app.uniswap.org/explore/pools/arbitrum/0xec6e37b2d66aa5ef5a9fc296b4da3474b121f512428dd425a51c6424955fc5eb?chart=price",
   "status": "ok",
   "market": {
-    "price_usd": 334.6747062814832,
-    "price_usdc": 334.6747062814832,
-    "liquidity_usd": 5730033.268348897,
-    "volume_24h": 772148.618587,
-    "change_24h_pct": -11.536314678663384,
-    "change_7d_pct": -53.726456200130265
+    "price_usd": 331.69247190535884,
+    "price_usdc": 331.69247190535884,
+    "liquidity_usd": 5704297.094399381,
+    "volume_24h": 765530.587689,
+    "change_24h_pct": -11.877945938180712,
+    "change_7d_pct": -54.05371903551808
   },
   "price_history": [
     {
@@ -1820,31 +1820,31 @@
     "pool": {
       "status": "ok"
     },
-    "DAY": {
-      "status": "ok",
-      "from": "2026-12-02T04:30:00.000Z",
-      "to": "2026-12-03T04:20:00.000Z",
-      "points": 144,
-      "change_window": {
-        "from": "2026-12-02T04:30:00.000Z",
-        "to": "2026-12-03T04:20:00.000Z"
-      }
-    },
-    "WEEK": {
-      "status": "ok",
-      "from": "2026-11-26T05:00:00.000Z",
-      "to": "2026-12-03T04:00:00.000Z",
-      "points": 168,
-      "change_window": {
-        "from": "2026-11-26T05:00:00.000Z",
-        "to": "2026-12-03T04:00:00.000Z"
-      }
-    },
     "MAX": {
       "status": "ok",
       "from": "2025-09-10T00:00:00.000Z",
       "to": "2026-12-03T00:00:00.000Z",
       "points": 450
+    },
+    "WEEK": {
+      "status": "ok",
+      "from": "2026-11-26T06:00:00.000Z",
+      "to": "2026-12-03T05:00:00.000Z",
+      "points": 168,
+      "change_window": {
+        "from": "2026-11-26T06:00:00.000Z",
+        "to": "2026-12-03T05:00:00.000Z"
+      }
+    },
+    "DAY": {
+      "status": "ok",
+      "from": "2026-12-02T05:40:00.000Z",
+      "to": "2026-12-03T05:30:00.000Z",
+      "points": 144,
+      "change_window": {
+        "from": "2026-12-02T05:40:00.000Z",
+        "to": "2026-12-03T05:30:00.000Z"
+      }
     }
   },
   "errors": [],
