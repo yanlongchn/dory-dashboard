@@ -4,6 +4,12 @@ const WORKFLOW = 'dory-daily.yml';
 export const runningStatuses = new Set(['queued', 'in_progress', 'requested', 'pending', 'waiting']);
 
 const minute = 60_000;
+export const recoveryCooldownMs = 30 * minute;
+
+export function inRecoveryCooldown(updatedAt, now) {
+  const age = now - Date.parse(updatedAt);
+  return !Number.isFinite(age) || age < recoveryCooldownMs;
+}
 
 export function overdueCollection({market, daily}, now) {
   const marketTime = Date.parse(market), dailyTime = Date.parse(daily);
@@ -44,8 +50,10 @@ export async function monitorDeployment({github, core, context, check = checkSit
     await report('Healthy', JSON.stringify(health));
     return {action: 'healthy', health};
   }
-  if (latest.conclusion === 'failure') {
-    if ((latest.run_attempt || 1) >= 3) throw Error('DORY workflow failed after 3 attempts. ' + (error || latest.html_url));
+  const exhausted = latest.conclusion === 'failure' && latest.run_attempt >= 3;
+  if (exhausted && inRecoveryCooldown(latest.updated_at, now))
+    throw Error('DORY workflow failed after 3 attempts. Waiting 30 minutes before a new recovery. ' + latest.html_url);
+  if (latest.conclusion === 'failure' && !exhausted) {
     const {data: jobs} = await github.rest.actions.listJobsForWorkflowRun({owner, repo, run_id: latest.id, filter: 'latest'});
     const failedCollection = jobs.jobs.some(job => job.name === 'collect' && job.conclusion === 'failure');
     if (!mode || (mode === 'market_only' && failedCollection)) {
@@ -54,14 +62,15 @@ export async function monitorDeployment({github, core, context, check = checkSit
       return {action: 'rerun_failed_jobs', run_id: latest.id, error};
     }
   }
-  if (error) {
+  if (error || exhausted) {
+    const reason = error || 'Previous run exhausted its retries';
     const consecutiveRepairs = data.workflow_runs.findIndex(run =>
       !(run.event === 'workflow_dispatch' && run.display_title === 'DORY automatic recovery' &&
-        (!mode || run.conclusion !== 'success')));
+        (!mode || run.conclusion !== 'success') && inRecoveryCooldown(run.updated_at, now)));
     if (consecutiveRepairs >= 3 || consecutiveRepairs === -1)
-      throw Error('Site remains unhealthy after 3 deployment recoveries. ' + error);
+      throw Error('Site remains unhealthy after 3 deployment recoveries within the cooldown window. ' + reason);
     await github.rest.actions.createWorkflowDispatch({owner, repo, workflow_id: WORKFLOW, ref: 'main', inputs: {mode: mode || 'deploy_only', recovery: 'true'}});
-    await report('Recovery started', (mode ? 'Requested ' + mode + '. ' : 'Requested deployment of the latest collected data. ') + error);
+    await report('Recovery started', (mode ? 'Requested ' + mode + '. ' : 'Requested deployment of the latest collected data. ') + reason);
     return {action: 'dispatch_deployment', error};
   }
   throw Error('Latest DORY workflow ended with ' + latest.conclusion);

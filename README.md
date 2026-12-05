@@ -129,8 +129,8 @@ Pages 部署直接使用上传步骤返回的 artifact ID，避免发布包刚�
 
 - 行情超过 45 分钟时补采行情。北京时间 22:25 后仍缺当晚 22:00 的全链快照时补采全量数据。网页或数据不可读取、版本不一致时检查是否需重新发布。
 - 有任务正在运行时等待，避免重复部署。新数据已入库而网站超过 15 分钟仍落后时重新部署；存储数据过期时重新采集并部署。
-- 失败任务仅重跑失败的 job，初次加重试最多 3 次；连续自动恢复发布也最多 3 轮。达到上限后监测工作流报错，原因和恢复动作写入运行摘要；不无限重试。GitHub 失败通知由账号的 Actions 通知设置决定。
+- 失败任务仅重跑失败的 job，初次加重试最多 3 次；30 分钟内的连续自动恢复发布最多 3 轮。达到上限后进入冷却，监测日志保留失败原因。冷却后如线上仍异常，可发起新一轮并重新判断应补采还是仅发布。GitHub 失败通知由账号的 Actions 通知设置决定。
 
 本地回归：`node scripts/verify-deployment.mjs`。只读线上检查：`node scripts/site-health.mjs`。手动恢复入口为主工作流的 Run workflow，可选择 `deploy_only` 仅发布已有数据，`market_only` 只采集和发布行情，或 `collect_and_deploy` 采集并发布全量数据。
 
-本机另用 macOS LaunchAgent 每 10 分钟运行 `scripts/local-watchdog.mjs`。线上数据逾期或读取异常时，它先检查生产和监测工作流的运行状态，再通过已有 GitHub CLI 登录触发监测。它独立于 GitHub 的定时触发，依赖本机已登录、处于唤醒状态且能访问 GitHub。GitHub Actions 仍承担采集与部署。
+本机另用 macOS LaunchAgent 每 10 分钟运行 `scripts/local-watchdog.mjs`。线上数据逾期或读取异常时，它先检查生产和监测工作流的运行状态，再通过已有 GitHub CLI 登录触发监测。生产任务耗尽重试或手动触发的监测失败后，本机等待 30 分钟再补触发。它独立于 GitHub 的定时触发，依赖本机已登录、处于唤醒状态且能访问 GitHub。GitHub Actions 仍承担采集与部署。

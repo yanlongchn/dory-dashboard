@@ -1,7 +1,7 @@
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {resolve} from 'node:path';
-import {overdueCollection, runningStatuses} from './monitor-deployment.mjs';
+import {inRecoveryCooldown, overdueCollection, runningStatuses} from './monitor-deployment.mjs';
 import {checkSite} from './site-health.mjs';
 
 const repo = 'yanlongchn/dory-dashboard';
@@ -23,10 +23,14 @@ export async function runWatchdog({check = checkSite, gh = runGh, now = Date.now
   }
 
   for (const workflow of [production, monitor]) {
-    const runs = JSON.parse(gh(['run', 'list', '--workflow', workflow, '--branch', 'main', '--limit', '5', '--json', 'databaseId,status,createdAt']));
+    const runs = JSON.parse(gh(['run', 'list', '--workflow', workflow, '--branch', 'main', '--limit', '5', '--json', 'databaseId,status,createdAt,updatedAt,attempt,conclusion,event']));
     const recent = runs.find(run => runningStatuses.has(run.status) ||
       (workflow === monitor && now - Date.parse(run.createdAt) < 10 * 60_000));
     if (recent) return {action: 'wait', workflow, run_id: recent.databaseId, issue};
+    const last = workflow === production ? runs[0] : runs.find(run => run.event === 'workflow_dispatch');
+    const exhausted = last?.conclusion === 'failure' && (workflow === monitor || last.attempt >= 3);
+    if (exhausted && inRecoveryCooldown(last.updatedAt, now))
+      return {action: 'cooldown', workflow, run_id: last.databaseId, issue};
   }
 
   const url = gh(['workflow', 'run', monitor, '--ref', 'main']);

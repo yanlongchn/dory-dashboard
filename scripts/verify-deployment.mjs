@@ -101,7 +101,7 @@ function monitorMock({runs, storedMarket = market, storedDaily = daily, result =
   return {actions, run: () => monitorDeployment({github, context, core: coreMock(), now,
     check: async () => {if (failure) throw Error(failure); return result;}})};
 }
-const run = {id: 123, status: 'completed', conclusion: 'success', run_attempt: 1, event: 'schedule', html_url: 'https://github.com/example/run/123'};
+const run = {id: 123, status: 'completed', conclusion: 'success', run_attempt: 1, event: 'schedule', html_url: 'https://github.com/example/run/123', updated_at: timestamp};
 test('monitor confirms healthy production and avoids duplicate recovery while a run is active', async () => {
   const healthy = monitorMock({runs: [run]});
   assert.equal((await healthy.run()).action, 'healthy'); assert.equal(healthy.actions.length, 0);
@@ -114,6 +114,10 @@ test('monitor retries only failed jobs and stops at three attempts', async () =>
   assert.equal(failure.actions[0].run_id, 123);
   const capped = monitorMock({runs: [{...run, conclusion: 'failure', run_attempt: 3}], failure: 'offline'});
   await assert.rejects(capped.run(), /3 attempts/); assert.equal(capped.actions.length, 0);
+  const cooled = monitorMock({runs: [{...run, conclusion: 'failure', run_attempt: 3, updated_at: '2026-11-24T23:30:00Z'}],
+    storedMarket: {...market, generated_at: '2026-11-24T22:54:00Z'}, failure: 'stale'});
+  assert.equal((await cooled.run()).action, 'dispatch_deployment');
+  assert.equal(cooled.actions[0].inputs.mode, 'market_only');
 });
 test('monitor republishes fresh stored data but collects again when repository data is stale', async () => {
   const offline = monitorMock({runs: [run], failure: 'offline'});
@@ -135,6 +139,9 @@ test('monitor catches data collected but missing online and bounds successive re
   const recoveries = Array.from({length: 3}, () => ({...run, event: 'workflow_dispatch', display_title: 'DORY automatic recovery'}));
   const capped = monitorMock({runs: [...recoveries, run], failure: 'offline'});
   await assert.rejects(capped.run(), /3 deployment recoveries/); assert.equal(capped.actions.length, 0);
+  const cooled = monitorMock({runs: recoveries.map(r => ({...r, updated_at: '2026-11-24T23:29:00Z'})), failure: 'offline'});
+  assert.equal((await cooled.run()).action, 'dispatch_deployment');
+  assert.equal(cooled.actions[0].inputs.mode, 'deploy_only');
 });
 
 
@@ -163,6 +170,11 @@ test('a healthy Mac watchdog is read-only and stale data triggers the monitor on
     return args.includes('dory-monitor.yml') ? JSON.stringify([{databaseId: 45, status: 'completed', createdAt: new Date(now - 60_000).toISOString()}]) : '[]';
   };
   assert.equal((await runWatchdog({now, check: stale, gh: statusGh})).action, 'wait');
+  const failedGh = args => {
+    assert.equal(args[0], 'run');
+    return JSON.stringify([{databaseId: 46, status: 'completed', attempt: 3, conclusion: 'failure', updatedAt: timestamp}]);
+  };
+  assert.equal((await runWatchdog({now, check: stale, gh: failedGh})).action, 'cooldown');
 });
 
 test('earlier successful automatic recoveries do not stop a later missed market slot', async () => {
