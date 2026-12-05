@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T14:27:51.332Z",
+  "generated_at": "2026-12-05T15:18:14.198Z",
   "chain_id": 42161,
   "pool_id": "0xec6e37b2d66aa5ef5a9fc296b4da3474b121f512428dd425a51c6424955fc5eb",
   "provider": "Uniswap",
   "source_url": "https://app.uniswap.org/explore/pools/arbitrum/0xec6e37b2d66aa5ef5a9fc296b4da3474b121f512428dd425a51c6424955fc5eb?chart=price",
   "status": "ok",
   "market": {
-    "price_usd": 278.54532597226347,
-    "price_usdc": 278.54532597226347,
-    "liquidity_usd": 5210224.634736751,
-    "volume_24h": 188289.200709,
-    "change_24h_pct": -3.688104049327956,
-    "change_7d_pct": -62.64323280651807
+    "price_usd": 278.36948025641817,
+    "price_usdc": 278.36948025641817,
+    "liquidity_usd": 5208556.568518257,
+    "volume_24h": 174865.443326,
+    "change_24h_pct": -3.543193519565613,
+    "change_7d_pct": -62.684640413842416
   },
   "price_history": [
     {
@@ -1830,22 +1830,12 @@
     },
     "DAY": {
       "status": "ok",
-      "from": "2026-12-04T14:30:00.000Z",
-      "to": "2026-12-05T14:20:00.000Z",
+      "from": "2026-12-04T15:20:00.000Z",
+      "to": "2026-12-05T15:10:00.000Z",
       "points": 144,
       "change_window": {
-        "from": "2026-12-04T14:30:00.000Z",
-        "to": "2026-12-05T14:20:00.000Z"
-      }
-    },
-    "WEEK": {
-      "status": "ok",
-      "from": "2026-11-28T15:00:00.000Z",
-      "to": "2026-12-05T14:00:00.000Z",
-      "points": 168,
-      "change_window": {
-        "from": "2026-11-28T15:00:00.000Z",
-        "to": "2026-12-05T14:00:00.000Z"
+        "from": "2026-12-04T15:20:00.000Z",
+        "to": "2026-12-05T15:10:00.000Z"
       }
     },
     "MAX": {
@@ -1853,6 +1843,16 @@
       "from": "2025-09-10T00:00:00.000Z",
       "to": "2026-12-05T00:00:00.000Z",
       "points": 452
+    },
+    "WEEK": {
+      "status": "ok",
+      "from": "2026-11-28T16:00:00.000Z",
+      "to": "2026-12-05T15:00:00.000Z",
+      "points": 168,
+      "change_window": {
+        "from": "2026-11-28T16:00:00.000Z",
+        "to": "2026-12-05T15:00:00.000Z"
+      }
     }
   },
   "errors": [],
