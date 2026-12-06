@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T21:08:00.459Z",
+  "generated_at": "2026-12-06T21:36:33.437Z",
   "chain_id": 42161,
   "pool_id": "0xec6e37b2d66aa5ef5a9fc296b4da3474b121f512428dd425a51c6424955fc5eb",
   "provider": "Uniswap",
@@ -10,7 +10,7 @@
     "price_usd": 0.019738483775626068,
     "price_usdc": 0.019738483775626068,
     "liquidity_usd": 39763.8413203918,
-    "volume_24h": 2412148.135835,
+    "volume_24h": 2412066.240023,
     "change_24h_pct": -99.9928977570644,
     "change_7d_pct": -99.9955829744054
   },
