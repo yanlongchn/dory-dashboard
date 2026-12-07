@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {POOL, DORY, USDC, validateUniswapPool, pricePoints, historyChange, collectUniswapMarket} from './uniswap-market.mjs';
+import {POOL, AEON, USDC, validateUniswapPool, pricePoints, historyChange, collectUniswapMarket} from './uniswap-market.mjs';
 const now = Date.parse('2026-11-13T00:00:00Z');
-const pool = () => ({pool: {poolIdentifier: POOL, chainId: 42161, protocolVersion: 'V4', token0Address: DORY,
-  token1Address: USDC, token0Metadata: {decimals: 18}, token1Metadata: {decimals: 6}, feeTier: 10000,
+const pool = () => ({pool: {poolIdentifier: POOL, chainId: 42161, protocolVersion: 'V4', token0Address: AEON,
+  token1Address: USDC, token0Metadata: {decimals: 18}, token1Metadata: {decimals: 6}, feeTier: 0,
   token0PriceUsd: '100', token1PriceUsd: '0.999', tvlUsd: 100000, volumeUsd1d: 0}});
 test('official quote validates the exact pool and preserves zero volume', () => {
   const result = validateUniswapPool(pool());

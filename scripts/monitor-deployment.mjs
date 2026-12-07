@@ -27,7 +27,7 @@ export async function monitorDeployment({github, core, context, check = checkSit
   const {owner, repo} = context.repo;
   const {data} = await github.rest.actions.listWorkflowRuns({owner, repo, workflow_id: WORKFLOW, branch: 'main', per_page: 10});
   const latest = data.workflow_runs[0];
-  if (!latest) throw Error('No DORY workflow runs exist');
+  if (!latest) throw Error('No AEON workflow runs exist');
   let health = null, error = null;
   try { health = await check({now}); } catch (failure) { error = failure.message; }
   const stored = await Promise.all(['market', 'latest'].map(async name => {
@@ -42,7 +42,7 @@ export async function monitorDeployment({github, core, context, check = checkSit
       now - Date.parse(item.generated_at) > 15 * minute)) error = 'Collected data is newer than the online deployment';
   const active = data.workflow_runs.find(run => runningStatuses.has(run.status));
   if (active) {
-    core.info('DORY workflow ' + active.id + ' is already running');
+    core.info('AEON workflow ' + active.id + ' is already running');
     await report('Run in progress', error || 'Waiting for the active collection and deployment');
     return {action: 'wait', run_id: active.id, health, error};
   }
@@ -52,7 +52,7 @@ export async function monitorDeployment({github, core, context, check = checkSit
   }
   const exhausted = latest.conclusion === 'failure' && latest.run_attempt >= 3;
   if (exhausted && inRecoveryCooldown(latest.updated_at, now))
-    throw Error('DORY workflow failed after 3 attempts. Waiting 30 minutes before a new recovery. ' + latest.html_url);
+    throw Error('AEON workflow failed after 3 attempts. Waiting 30 minutes before a new recovery. ' + latest.html_url);
   if (latest.conclusion === 'failure' && !exhausted) {
     const {data: jobs} = await github.rest.actions.listJobsForWorkflowRun({owner, repo, run_id: latest.id, filter: 'latest'});
     const failedCollection = jobs.jobs.some(job => job.name === 'collect' && job.conclusion === 'failure');
@@ -65,7 +65,7 @@ export async function monitorDeployment({github, core, context, check = checkSit
   if (error || exhausted) {
     const reason = error || 'Previous run exhausted its retries';
     const consecutiveRepairs = data.workflow_runs.findIndex(run =>
-      !(run.event === 'workflow_dispatch' && run.display_title === 'DORY automatic recovery' &&
+      !(run.event === 'workflow_dispatch' && run.display_title === 'AEON automatic recovery' &&
         (!mode || run.conclusion !== 'success') && inRecoveryCooldown(run.updated_at, now)));
     if (consecutiveRepairs >= 3 || consecutiveRepairs === -1)
       throw Error('Site remains unhealthy after 3 deployment recoveries within the cooldown window. ' + reason);
@@ -73,7 +73,7 @@ export async function monitorDeployment({github, core, context, check = checkSit
     await report('Recovery started', (mode ? 'Requested ' + mode + '. ' : 'Requested deployment of the latest collected data. ') + reason);
     return {action: 'dispatch_deployment', error};
   }
-  throw Error('Latest DORY workflow ended with ' + latest.conclusion);
+  throw Error('Latest AEON workflow ended with ' + latest.conclusion);
 
   async function report(title, message) {
     core.info(title + '. ' + message);

@@ -41,7 +41,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1
   try {
     console.log(JSON.stringify({at: new Date().toISOString(), ...await runWatchdog()}));
   } catch (error) {
-    console.error(new Date().toISOString() + ' DORY watchdog: ' + error.message);
+    console.error(new Date().toISOString() + ' AEON watchdog: ' + error.message);
     process.exitCode = 1;
   }
 }

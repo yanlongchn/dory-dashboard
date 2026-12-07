@@ -1,3 +1,4 @@
+import {AEON, POOL} from './asset.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {checkSite, verifyPublishedSite} from './site-health.mjs';
@@ -11,9 +12,9 @@ import path from 'node:path';
 const now = Date.parse('2026-11-25T00:00:00Z');
 const timestamp = new Date(now - 10 * 60000).toISOString();
 const manifest = {run_id: '123', run_attempt: '1', commit: 'a'.repeat(40), market_generated_at: timestamp, daily_generated_at: timestamp};
-const market = {generated_at: timestamp, provider: 'Uniswap', chain_id: 42161,
-  pool_id: '0xec6e37b2d66aa5ef5a9fc296b4da3474b121f512428dd425a51c6424955fc5eb', market: {price_usd: 718}};
-const daily = {generated_at: timestamp, status: 'ok'};
+const market = {generated_at: timestamp, provider: 'Uniswap', symbol: 'AEON', chain_id: 42161,
+  pool_id: POOL, market: {price_usd: 718}};
+const daily = {generated_at: timestamp, status: 'ok', symbol: 'AEON', token_address: AEON, pool_id: POOL, chain_id: 42161, supply:{total: 1}};
 const health = {...manifest};
 const context = {repo: {owner: 'yanlongchn', repo: 'dory-dashboard'}, sha: 'a'.repeat(40)};
 function coreMock() {
@@ -24,7 +25,7 @@ function coreMock() {
 }
 function fetchMock(changes = {}) {
   const files = {'deployment.json': manifest, 'data/market.json': market, 'data/latest.json': daily,
-    '': '<title>DORY</title><script src="dashboard.js"></script>', 'dashboard.js': 'const DATA_MARKET = "data/market.json";', ...changes};
+    '': '<title>AEON</title><script src="dashboard.js"></script>', 'dashboard.js': 'const DATA_MARKET = "data/market.json";', ...changes};
   return async url => {
     const name = url.pathname.replace('/dory-dashboard/', '');
     const value = files[name];
@@ -39,6 +40,7 @@ test('online checks require fresh pool data, matching manifest, and actual page 
     [{'data/market.json': {...market, generated_at: new Date(now - 91 * 60000).toISOString()}}, /stale/],
     [{'data/latest.json': {...daily, generated_at: new Date(now - 37 * 3600000).toISOString()}}, /stale/],
     [{'data/market.json': {...market, pool_id: 'wrong'}}, /quote/],
+    [{'data/latest.json': {...daily, token_address: 'different'}}, /identity/],
     [{'deployment.json': {...manifest, market_generated_at: 'old'}}, /timestamps/],
     [{'dashboard.js': 'broken'}, /incomplete/],
     [{'data/market.json': null}, /HTTP 503/],
@@ -136,7 +138,7 @@ test('monitor catches data collected but missing online and bounds successive re
   const newer = {...market, generated_at: new Date(now - 20 * 60000).toISOString()};
   const mismatch = monitorMock({runs: [run], storedMarket: newer, result: {...health, market_generated_at: new Date(now - 60 * 60000).toISOString()}});
   await mismatch.run(); assert.equal(mismatch.actions[0].inputs.mode, 'deploy_only');
-  const recoveries = Array.from({length: 3}, () => ({...run, event: 'workflow_dispatch', display_title: 'DORY automatic recovery'}));
+  const recoveries = Array.from({length: 3}, () => ({...run, event: 'workflow_dispatch', display_title: 'AEON automatic recovery'}));
   const capped = monitorMock({runs: [...recoveries, run], failure: 'offline'});
   await assert.rejects(capped.run(), /3 deployment recoveries/); assert.equal(capped.actions.length, 0);
   const cooled = monitorMock({runs: recoveries.map(r => ({...r, updated_at: '2026-11-24T23:29:00Z'})), failure: 'offline'});
@@ -178,7 +180,7 @@ test('a healthy Mac watchdog is read-only and stale data triggers the monitor on
 });
 
 test('earlier successful automatic recoveries do not stop a later missed market slot', async () => {
-  const repairs = Array.from({length: 3}, () => ({...run, event: 'workflow_dispatch', display_title: 'DORY automatic recovery'}));
+  const repairs = Array.from({length: 3}, () => ({...run, event: 'workflow_dispatch', display_title: 'AEON automatic recovery'}));
   const next = monitorMock({runs: repairs, storedMarket: {...market, generated_at: '2026-11-24T22:55:00Z'}});
   assert.equal((await next.run()).action, 'dispatch_deployment');
   assert.equal(next.actions[0].inputs.mode, 'market_only');

@@ -1,9 +1,9 @@
-name: DORY deployment monitor
+name: AEON deployment monitor
 
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: [DORY daily data and Pages]
+    workflows: [AEON daily data and Pages]
     types: [completed]
     branches: [main]
   schedule:

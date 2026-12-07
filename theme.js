@@ -1,6 +1,6 @@
 (function (root) {
   'use strict';
-  const key = 'dory-color-theme';
+  const key = 'aeon-color-theme';
   const valid = value => value === 'light' || value === 'dark';
   let choice = null, system = null;
   const listeners = new Set();
@@ -34,6 +34,6 @@
     choice = valid(event.newValue) ? event.newValue : null;
     apply(choice || systemTheme());
   });
-  root.DoryTheme = {current, syncButton, toggle: () => apply(current() === 'dark' ? 'light' : 'dark', true),
+  root.AeonTheme = {current, syncButton, toggle: () => apply(current() === 'dark' ? 'light' : 'dark', true),
     subscribe(listener) { listeners.add(listener); return () => listeners.delete(listener); }};
 })(globalThis);

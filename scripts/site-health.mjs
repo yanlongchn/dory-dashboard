@@ -3,7 +3,7 @@ import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 
 export const SITE_URL = 'https://yanlongchn.github.io/dory-dashboard/';
-const POOL = '0xec6e37b2d66aa5ef5a9fc296b4da3474b121f512428dd425a51c6424955fc5eb';
+import {AEON, POOL} from './asset.mjs';
 const ageMinutes = (time, now) => (now - Date.parse(time)) / 60000;
 
 export async function checkSite({expected = null, now = Date.now(), fetcher = fetch} = {}) {
@@ -19,11 +19,13 @@ export async function checkSite({expected = null, now = Date.now(), fetcher = fe
   ]);
   if (!/^\d+$/.test(String(manifest.run_id)) || !/^[a-f0-9]{40}$/.test(manifest.commit || ''))
     throw Error('Online deployment manifest is invalid');
-  if (!html.includes('DORY') || !html.includes('dashboard.js') || !script.includes('DATA_MARKET'))
+  if (!html.includes('AEON') || !html.includes('dashboard.js') || !script.includes('DATA_MARKET'))
     throw Error('Online page or dashboard script is incomplete');
-  if (market.provider !== 'Uniswap' || market.pool_id !== POOL || market.chain_id !== 42161 ||
+  if (market.symbol !== 'AEON' || market.provider !== 'Uniswap' || market.pool_id !== POOL || market.chain_id !== 42161 ||
       typeof market.market?.price_usd !== 'number' || !(market.market.price_usd > 0))
     throw Error('Online Uniswap pool quote is invalid');
+  if (daily.symbol !== 'AEON' || daily.token_address !== AEON || daily.pool_id !== POOL || daily.chain_id !== 42161 || !Number.isFinite(daily.supply?.total))
+    throw Error('Online AEON chain snapshot identity or supply is invalid');
   if (!['ok', 'partial'].includes(daily.status)) throw Error('Online daily snapshot has no usable evidence');
   for (const [name, time, maxAge] of [['market', market.generated_at, 90], ['daily', daily.generated_at, 36 * 60]]) {
     const age = ageMinutes(time, now);
