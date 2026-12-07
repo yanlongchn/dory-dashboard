@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "symbol": "AEON",
-  "generated_at": "2026-12-07T08:05:12.890Z",
+  "generated_at": "2026-12-07T08:52:56.496Z",
   "chain_id": 42161,
   "pool_id": "0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6",
   "provider": "Uniswap",
   "source_url": "https://app.uniswap.org/explore/pools/arbitrum/0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6?chart=price",
   "status": "ok",
   "market": {
-    "price_usd": 0.0060804153688175135,
-    "price_usdc": 0.0060804153688175135,
-    "liquidity_usd": 5134665.36572982,
-    "volume_24h": 732064.057083,
+    "price_usd": 0.006211963021786601,
+    "price_usdc": 0.006211963021786601,
+    "liquidity_usd": 5189911.178952034,
+    "volume_24h": 763942.971616,
     "change_24h_pct": null,
     "change_7d_pct": null
   },
@@ -447,6 +447,22 @@
     {
       "t": 1796630400000,
       "p": 0.006069198797442286
+    },
+    {
+      "t": 1796631000000,
+      "p": 0.006186823924084862
+    },
+    {
+      "t": 1796631600000,
+      "p": 0.006207386301566937
+    },
+    {
+      "t": 1796632200000,
+      "p": 0.006209916620625197
+    },
+    {
+      "t": 1796632800000,
+      "p": 0.006207880659641189
     }
   ],
   "sources": {
@@ -456,11 +472,11 @@
     "DAY": {
       "status": "ok",
       "from": "2026-12-06T14:10:00.000Z",
-      "to": "2026-12-07T08:00:00.000Z",
-      "points": 108,
+      "to": "2026-12-07T08:40:00.000Z",
+      "points": 112,
       "change_window": {
         "from": null,
-        "to": "2026-12-07T08:00:00.000Z"
+        "to": "2026-12-07T08:40:00.000Z"
       }
     },
     "WEEK": {
