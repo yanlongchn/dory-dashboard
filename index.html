@@ -365,6 +365,14 @@ select, .scenario-inputs input {
   </div>
 </div>
 <div class="sourcebar" aria-label="数据采集状态"><span class="pill" id="srcMarket" title="看板打开时每 30 分钟刷新">行情：等待</span><span class="pill" id="srcRpc">链上：等待</span><span class="pill" id="srcChain">快照：等待</span><span class="pill" id="srcHolders">持币地址：等待索引</span></div>
+<aside class="policy-grid" aria-label="AEON 业务规则">
+  <article class="policy-card">
+    <div><h2>官方迁移与交易</h2><p>AEON 为 DORY 官方迁移后的新币。AEON 开矿和卖出均无限制。</p></div>
+  </article>
+  <article class="policy-card">
+    <div><h2>收益规则</h2><p>沿用 DORY 收益口径。基础日收益为计产本金的 0.85%，按 U 核算，每 15 分钟按结算价换算为 AEON，累计收益额度为计产本金的 200%。<a href="./docs/monitoring-rules.md">查看规则口径</a></p></div>
+  </article>
+</aside>
 <div class="overview">
 <article class="metric"><h2 class="metric-label">AEON 价格 · USD</h2><div class="big" id="price">暂无数据</div><p class="small" id="marketAsOf">等待行情</p><div class="row"><span>24 小时涨跌</span><strong id="chg24">—</strong></div></article>
 <article class="metric"><h2 class="metric-label">池流动性 · USD</h2><div class="big" id="tvl">暂无数据</div><p class="small">Uniswap TVL</p><div class="row"><span>池内 USDC 本金</span><strong id="reserve">—</strong></div></article>
