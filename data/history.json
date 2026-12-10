@@ -409,6 +409,142 @@
       "generated_at": "2026-12-09T14:35:56.928Z",
       "date_bj": "2026-12-09",
       "status": "ok"
+    },
+    {
+      "schema_version": 3,
+      "symbol": "AEON",
+      "token_address": "0x13140c368ed9edb0ad446ef2a6fd4df6ef241319",
+      "pool_id": "0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6",
+      "chain_id": 42161,
+      "market": {
+        "price_usd": 0.005513526566388154,
+        "price_usdc": 0.005513526566388154,
+        "liquidity_usd": 4889452.486491838,
+        "volume_24h": 160154.392674,
+        "change_24h_pct": -3.052072440070419,
+        "change_7d_pct": null,
+        "buys": 230,
+        "sells": 1867,
+        "buy_usdc": 42214.93650000002,
+        "sell_usdc": 80787.0204830001
+      },
+      "pool": {
+        "liquidity_usd": 4889452.486491838,
+        "state_view": {
+          "sqrt_price_x96": "5882938651556350362427",
+          "tick": -328333,
+          "protocol_fee": 0,
+          "lp_fee": 0,
+          "price_usdc_per_aeon": 0.005513526566388155,
+          "active_liquidity": "32924220272629096729",
+          "virtual_aeon": 443405180.4577633,
+          "virtual_usdc": 2444726.2421280122,
+          "virtual_equivalent_tvl_usdc": 4889452.4842560245,
+          "virtual_semantics": "Local constant-active-L virtual reserves, not fee-excluded principal, withdrawable funds or treasury backing; crossing ticks requires a new liquidity curve."
+        },
+        "key": {
+          "fee": 0,
+          "hooks": "0xce7e025be5e63fc8f4e409d7c8f8cf04aafdeaec",
+          "initialize_tx": "0x35fecc098243f6d7fc318b0447e0ac19766e2941d0a528a1620ed8cf48481c86"
+        },
+        "has_custom_accounting": true,
+        "swap_net_usdc": -38572.083983000084,
+        "swap_net_aeon": 6887236.252867889,
+        "lp_activity": {
+          "add_events": 0,
+          "remove_events": 0,
+          "zero_delta_events": 0,
+          "total_events": 0,
+          "transactions": 0,
+          "position_manager_events": 0,
+          "single_withdrawal_pct": null,
+          "lp_owner": null,
+          "automation_status": "unverified",
+          "note": "Event sender is a routing contract, not proof of NFT ownership or automated operation; no withdrawal value percentage inferred from liquidityDelta."
+        }
+      },
+      "supply": {
+        "total": 951116203.0103976,
+        "minted_24h": 23928848.992025007,
+        "burned_24h": 6759360.162436042,
+        "change_24h": 17169488.829588965,
+        "reconciled_24h": true,
+        "minted_7d": 1118157806.1354635,
+        "burned_7d": 167041603.12506595,
+        "change_7d": 951116203.0103976,
+        "reconciled_7d": true
+      },
+      "holders": {
+        "count": 17560,
+        "status": "indexed",
+        "as_of": "2026-12-10T04:52:30.435Z",
+        "source": "https://arbitrum.blockscout.com/api/v2/tokens/0x13140c368ed9edb0ad446ef2a6fd4df6ef241319",
+        "timing": "retrieval time; indexer does not expose an exact indexed block or update timestamp"
+      },
+      "migration": {
+        "day": {
+          "claims": 1109,
+          "legacy_in": 159.0580239866499,
+          "aeon_minted": 7631552.083395738
+        },
+        "week": {
+          "claims": 18418,
+          "legacy_in": 9828.749210412303,
+          "aeon_minted": 523108579.3042337
+        }
+      },
+      "sources": {
+        "pool_state": {
+          "status": "ok"
+        },
+        "holders": {
+          "status": "ok"
+        },
+        "pool_reserves": {
+          "status": "ok"
+        },
+        "swaps": {
+          "status": "ok"
+        },
+        "lp_activity": {
+          "status": "ok"
+        },
+        "mint": {
+          "status": "ok"
+        },
+        "burn": {
+          "status": "ok"
+        },
+        "migration": {
+          "status": "ok"
+        },
+        "supply_24h": {
+          "status": "ok"
+        },
+        "supply_7d": {
+          "status": "ok"
+        }
+      },
+      "errors": [],
+      "market_source": {
+        "provider": "Uniswap",
+        "source_url": "https://app.uniswap.org/explore/pools/arbitrum/0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6?chart=price",
+        "generated_at": "2026-12-10T04:52:26.761Z"
+      },
+      "blocks": {
+        "to": 531943915,
+        "hash": "0x34ad4041d4bd689d0b15bf467cbc650d50f97c7d729a04841126c9824e94c1d9",
+        "to_ts": "2026-12-10T04:52:25.000Z",
+        "from_24h": 531625450,
+        "from_7d": 530786216,
+        "first_24h_ts": "2026-12-09T04:52:25.000Z",
+        "first_7d_ts": "2026-12-06T12:57:05.000Z",
+        "pool_first_24h_ts": "2026-12-09T04:52:25.000Z",
+        "deployed_at": "2026-12-06T12:57:05.000Z"
+      },
+      "generated_at": "2026-12-10T04:53:20.349Z",
+      "date_bj": "2026-12-10",
+      "status": "ok"
     }
   ]
 }
