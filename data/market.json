@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "symbol": "AEON",
-  "generated_at": "2026-12-11T06:55:47.420Z",
+  "generated_at": "2026-12-11T07:16:13.364Z",
   "chain_id": 42161,
   "pool_id": "0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6",
   "provider": "Uniswap",
   "source_url": "https://app.uniswap.org/explore/pools/arbitrum/0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6?chart=price",
   "status": "ok",
   "market": {
-    "price_usd": 0.005286756369055058,
-    "price_usdc": 0.005286756369055058,
-    "liquidity_usd": 4787845.672151244,
-    "volume_24h": 242266.562718,
-    "change_24h_pct": -3.3170797133535657,
+    "price_usd": 0.005287448363995718,
+    "price_usdc": 0.005287448363995718,
+    "liquidity_usd": 4788159.0031281635,
+    "volume_24h": 242445.7165,
+    "change_24h_pct": -3.1974104854789354,
     "change_7d_pct": null
   },
   "price_history": [
@@ -943,6 +943,10 @@
     {
       "t": 1796971800000,
       "p": 0.0052868745620738775
+    },
+    {
+      "t": 1796972400000,
+      "p": 0.005290082620163603
     }
   ],
   "sources": {
@@ -951,13 +955,19 @@
     },
     "DAY": {
       "status": "ok",
-      "from": "2026-12-10T07:00:00.000Z",
-      "to": "2026-12-11T06:50:00.000Z",
+      "from": "2026-12-10T07:10:00.000Z",
+      "to": "2026-12-11T07:00:00.000Z",
       "points": 144,
       "change_window": {
-        "from": "2026-12-10T07:00:00.000Z",
-        "to": "2026-12-11T06:50:00.000Z"
+        "from": "2026-12-10T07:10:00.000Z",
+        "to": "2026-12-11T07:00:00.000Z"
       }
+    },
+    "MAX": {
+      "status": "ok",
+      "from": "2026-12-07T00:00:00.000Z",
+      "to": "2026-12-11T00:00:00.000Z",
+      "points": 5
     },
     "WEEK": {
       "status": "ok",
@@ -968,12 +978,6 @@
         "from": null,
         "to": "2026-12-11T06:00:00.000Z"
       }
-    },
-    "MAX": {
-      "status": "ok",
-      "from": "2026-12-07T00:00:00.000Z",
-      "to": "2026-12-11T00:00:00.000Z",
-      "points": 5
     }
   },
   "errors": [],
