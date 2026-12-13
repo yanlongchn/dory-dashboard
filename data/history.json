@@ -825,29 +825,29 @@
       "pool_id": "0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6",
       "chain_id": 42161,
       "market": {
-        "price_usd": 0.004886000975466708,
-        "price_usdc": 0.004886000975466708,
-        "liquidity_usd": 4602801.862364413,
-        "volume_24h": 226211.411323,
-        "change_24h_pct": -7.973875508852357,
-        "change_7d_pct": null,
-        "buys": 362,
-        "sells": 2403,
-        "buy_usdc": 63844.84822000004,
-        "sell_usdc": 162277.8503900003
+        "price_usd": 0.004605313295071594,
+        "price_usdc": 0.004605313295071594,
+        "liquidity_usd": 4468637.177231242,
+        "volume_24h": 205462.62606,
+        "change_24h_pct": -10.813580382620314,
+        "change_7d_pct": -7.582982295162399,
+        "buys": 271,
+        "sells": 2691,
+        "buy_usdc": 38259.165186,
+        "sell_usdc": 170308.37495299982
       },
       "pool": {
-        "liquidity_usd": 4602801.862364413,
+        "liquidity_usd": 4468637.177231242,
         "state_view": {
-          "sqrt_price_x96": "5538043445315600665847",
-          "tick": -329541,
+          "sqrt_price_x96": "5376617903151873900536",
+          "tick": -330133,
           "protocol_fee": 0,
           "lp_fee": 0,
-          "price_usdc_per_aeon": 0.004886000975466708,
+          "price_usdc_per_aeon": 0.004605313295071594,
           "active_liquidity": "32924220272629096729",
-          "virtual_aeon": 471019323.0105006,
-          "virtual_usdc": 2301400.8716929746,
-          "virtual_equivalent_tvl_usdc": 4602801.743385949,
+          "virtual_aeon": 485161028.9967096,
+          "virtual_usdc": 2234318.537089162,
+          "virtual_equivalent_tvl_usdc": 4468637.074178324,
           "virtual_semantics": "Local constant-active-L virtual reserves, not fee-excluded principal, withdrawable funds or treasury backing; crossing ticks requires a new liquidity curve."
         },
         "key": {
@@ -856,8 +856,8 @@
           "initialize_tx": "0x35fecc098243f6d7fc318b0447e0ac19766e2941d0a528a1620ed8cf48481c86"
         },
         "has_custom_accounting": true,
-        "swap_net_usdc": -98433.00217000025,
-        "swap_net_aeon": 19319606.693163667,
+        "swap_net_usdc": -132049.20976699982,
+        "swap_net_aeon": 27073193.155540306,
         "lp_activity": {
           "add_events": 0,
           "remove_events": 0,
@@ -872,43 +872,43 @@
         }
       },
       "supply": {
-        "total": 993969888.1738856,
-        "minted_24h": 33351422.951543868,
-        "burned_24h": 11068508.184055166,
-        "change_24h": 22282914.767488696,
+        "total": 1008210278.970698,
+        "minted_24h": 37929031.51699696,
+        "burned_24h": 7133968.228636682,
+        "change_24h": 30795063.288360275,
         "reconciled_24h": true,
-        "minted_7d": 1209626108.3461318,
-        "burned_7d": 215656220.17224622,
-        "change_7d": 993969888.1738856,
+        "minted_7d": 679282793.5162836,
+        "burned_7d": 154337727.99076623,
+        "change_7d": 524945065.5255175,
         "reconciled_7d": true
       },
       "holders": {
-        "count": 19012,
+        "count": 19225,
         "status": "indexed",
-        "as_of": "2026-12-13T05:28:59.336Z",
+        "as_of": "2026-12-13T14:42:08.570Z",
         "source": "https://arbitrum.blockscout.com/api/v2/tokens/0x13140c368ed9edb0ad446ef2a6fd4df6ef241319",
         "timing": "retrieval time; indexer does not expose an exact indexed block or update timestamp"
       },
       "migration": {
         "day": {
-          "claims": 206,
-          "legacy_in": 25.350493324702757,
-          "aeon_minted": 1318425.9543779376
+          "claims": 186,
+          "legacy_in": 49.79281563383768,
+          "aeon_minted": 2805383.0483449856
         },
         "week": {
-          "claims": 19501,
-          "legacy_in": 9990.082477772476,
-          "aeon_minted": 531232190.8959242
+          "claims": 19603,
+          "legacy_in": 9932.624481366696,
+          "aeon_minted": 526356437.3532643
         }
       },
       "sources": {
         "pool_state": {
           "status": "ok"
         },
-        "pool_reserves": {
+        "holders": {
           "status": "ok"
         },
-        "holders": {
+        "pool_reserves": {
           "status": "ok"
         },
         "swaps": {
@@ -937,20 +937,20 @@
       "market_source": {
         "provider": "Uniswap",
         "source_url": "https://app.uniswap.org/explore/pools/arbitrum/0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6?chart=price",
-        "generated_at": "2026-12-13T05:28:51.904Z"
+        "generated_at": "2026-12-13T14:42:03.752Z"
       },
       "blocks": {
-        "to": 532863898,
-        "hash": "0x5817507ee5025629152059dc04e2cce6d397df6610eb594f3304083d15e03d71",
-        "to_ts": "2026-12-13T05:28:50.000Z",
-        "from_24h": 532580211,
-        "from_7d": 530786216,
-        "first_24h_ts": "2026-12-12T05:28:50.000Z",
-        "first_7d_ts": "2026-12-06T12:57:05.000Z",
-        "pool_first_24h_ts": "2026-12-12T05:28:50.000Z",
+        "to": 532974657,
+        "hash": "0x8f2f46473a6c53d4611348aba133885e671129c881b2d810ab69ea90337ab18a",
+        "to_ts": "2026-12-13T14:42:03.000Z",
+        "from_24h": 532695855,
+        "from_7d": 530811024,
+        "first_24h_ts": "2026-12-12T14:42:03.000Z",
+        "first_7d_ts": "2026-12-06T14:42:03.000Z",
+        "pool_first_24h_ts": "2026-12-12T14:42:03.000Z",
         "deployed_at": "2026-12-06T12:57:05.000Z"
       },
-      "generated_at": "2026-12-13T05:29:50.855Z",
+      "generated_at": "2026-12-13T14:43:20.376Z",
       "date_bj": "2026-12-13",
       "status": "ok"
     }
