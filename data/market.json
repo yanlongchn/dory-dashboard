@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "symbol": "AEON",
-  "generated_at": "2026-12-27T18:31:55.976Z",
+  "generated_at": "2026-12-27T18:41:25.107Z",
   "chain_id": 42161,
   "pool_id": "0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6",
   "provider": "Uniswap",
   "source_url": "https://app.uniswap.org/explore/pools/arbitrum/0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6?chart=price",
   "status": "ok",
   "market": {
-    "price_usd": 0.0018932846891871386,
-    "price_usdc": 0.0018932846891871386,
-    "liquidity_usd": 2865190.1909148325,
-    "volume_24h": 53535.574168,
+    "price_usd": 0.0018932466913618969,
+    "price_usdc": 0.0018932466913618969,
+    "liquidity_usd": 2865161.4387959074,
+    "volume_24h": 53546.139498,
     "change_24h_pct": -5.7206146699072535,
     "change_7d_pct": -29.729848808706283
   },
