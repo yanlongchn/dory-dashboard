@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "symbol": "AEON",
-  "generated_at": "2026-12-29T12:01:45.434Z",
+  "generated_at": "2026-12-29T12:20:52.625Z",
   "chain_id": 42161,
   "pool_id": "0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6",
   "provider": "Uniswap",
   "source_url": "https://app.uniswap.org/explore/pools/arbitrum/0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6?chart=price",
   "status": "ok",
   "market": {
-    "price_usd": 0.0017618417438267705,
-    "price_usdc": 0.0017618417438267705,
-    "liquidity_usd": 2763942.1064666808,
-    "volume_24h": 30794.257762,
+    "price_usd": 0.0017613797695795832,
+    "price_usdc": 0.0017613797695795832,
+    "liquidity_usd": 2763579.7147769234,
+    "volume_24h": 30960.950269,
     "change_24h_pct": -3.502443920029008,
     "change_7d_pct": -29.868715423515248
   },
@@ -1247,6 +1247,12 @@
         "to": "2026-12-29T12:00:00.000Z"
       }
     },
+    "MAX": {
+      "status": "ok",
+      "from": "2026-12-07T00:00:00.000Z",
+      "to": "2026-12-29T00:00:00.000Z",
+      "points": 23
+    },
     "WEEK": {
       "status": "ok",
       "from": "2026-12-22T13:00:00.000Z",
@@ -1256,12 +1262,6 @@
         "from": "2026-12-22T13:00:00.000Z",
         "to": "2026-12-29T12:00:00.000Z"
       }
-    },
-    "MAX": {
-      "status": "ok",
-      "from": "2026-12-07T00:00:00.000Z",
-      "to": "2026-12-29T00:00:00.000Z",
-      "points": 23
     }
   },
   "errors": [],
