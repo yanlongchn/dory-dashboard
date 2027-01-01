@@ -5,29 +5,29 @@
   "pool_id": "0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6",
   "chain_id": 42161,
   "market": {
-    "price_usd": 0.0015928956594413286,
-    "price_usdc": 0.0015928956594413286,
-    "liquidity_usd": 2628083.494348789,
-    "volume_24h": 23915.170179,
-    "change_24h_pct": -3.0135917264202727,
-    "change_7d_pct": -27.81712877166417,
+    "price_usd": 0.001588493522173024,
+    "price_usdc": 0.001588493522173024,
+    "liquidity_usd": 2624449.487174999,
+    "volume_24h": 25087.31949,
+    "change_24h_pct": -3.2138500809075876,
+    "change_7d_pct": -27.59261770166853,
     "buys": 11,
-    "sells": 934,
+    "sells": 1014,
     "buy_usdc": 1738.44,
-    "sell_usdc": 22012.023491999993
+    "sell_usdc": 23354.653603999996
   },
   "pool": {
-    "liquidity_usd": 2628083.494348789,
+    "liquidity_usd": 2624449.487174999,
     "state_view": {
-      "sqrt_price_x96": "3162082874968503304135",
-      "tick": -340750,
+      "sqrt_price_x96": "3157710475120033812695",
+      "tick": -340777,
       "protocol_fee": 0,
       "lp_fee": 0,
-      "price_usdc_per_aeon": 0.0015928956594413286,
+      "price_usdc_per_aeon": 0.0015884935221730239,
       "active_liquidity": "32924220272629096729",
-      "virtual_aeon": 824938996.7178761,
-      "virtual_usdc": 1314041.7471757892,
-      "virtual_equivalent_tvl_usdc": 2628083.4943515784,
+      "virtual_aeon": 826081268.3645853,
+      "virtual_usdc": 1312224.743585619,
+      "virtual_equivalent_tvl_usdc": 2624449.487171238,
       "virtual_semantics": "Local constant-active-L virtual reserves, not fee-excluded principal, withdrawable funds or treasury backing; crossing ticks requires a new liquidity curve."
     },
     "key": {
@@ -36,8 +36,8 @@
       "initialize_tx": "0x35fecc098243f6d7fc318b0447e0ac19766e2941d0a528a1620ed8cf48481c86"
     },
     "has_custom_accounting": true,
-    "swap_net_usdc": -20273.583491999994,
-    "swap_net_aeon": 12534121.14122196,
+    "swap_net_usdc": -21616.213603999997,
+    "swap_net_aeon": 13387465.321058908,
     "lp_activity": {
       "add_events": 0,
       "remove_events": 0,
@@ -52,20 +52,20 @@
     }
   },
   "supply": {
-    "total": 1643550365.1835177,
-    "minted_24h": 36349505.825597525,
+    "total": 1646886854.2283647,
+    "minted_24h": 37452286.45880551,
     "burned_24h": 965558.3657860841,
-    "change_24h": 35383947.45981144,
+    "change_24h": 36486728.093019426,
     "reconciled_24h": true,
-    "minted_7d": 247182839.83163944,
-    "burned_7d": 19705176.451124307,
-    "change_7d": 227477663.38051516,
+    "minted_7d": 245260714.45335525,
+    "burned_7d": 19642972.87207315,
+    "change_7d": 225617741.5812821,
     "reconciled_7d": true
   },
   "holders": {
-    "count": 22392,
+    "count": 22451,
     "status": "indexed",
-    "as_of": "2027-01-01T16:02:42.417Z",
+    "as_of": "2027-01-01T21:08:11.616Z",
     "source": "https://arbitrum.blockscout.com/api/v2/tokens/0x13140c368ed9edb0ad446ef2a6fd4df6ef241319",
     "timing": "retrieval time; indexer does not expose an exact indexed block or update timestamp"
   },
@@ -117,20 +117,20 @@
   "market_source": {
     "provider": "Uniswap",
     "source_url": "https://app.uniswap.org/explore/pools/arbitrum/0xc49d2f2793ac232a75c9df2ac8243f1fe3e39e5ac1747642c1f1d78b96e8f2a6?chart=price",
-    "generated_at": "2027-01-01T16:02:39.596Z"
+    "generated_at": "2027-01-01T21:08:10.135Z"
   },
   "blocks": {
-    "to": 538693943,
-    "hash": "0x14c02c08dd8c1e18942e94d10fa4e2a95cea3abcdb08a979c3d3315ae0ea6f71",
-    "to_ts": "2027-01-01T16:02:38.000Z",
-    "from_24h": 538401529,
-    "from_7d": 536629383,
-    "first_24h_ts": "2026-12-31T16:02:38.000Z",
-    "first_7d_ts": "2026-12-25T16:02:38.000Z",
-    "pool_first_24h_ts": "2026-12-31T16:02:38.000Z",
+    "to": 538755915,
+    "hash": "0x0a44498f679bccd8056b47676984bdfc589684f8f7d9f96a43d9c13997542760",
+    "to_ts": "2027-01-01T21:08:09.000Z",
+    "from_24h": 538466073,
+    "from_7d": 536688464,
+    "first_24h_ts": "2026-12-31T21:08:09.000Z",
+    "first_7d_ts": "2026-12-25T21:08:09.000Z",
+    "pool_first_24h_ts": "2026-12-31T21:08:09.000Z",
     "deployed_at": "2026-12-06T12:57:05.000Z"
   },
-  "generated_at": "2027-01-01T16:03:38.787Z",
+  "generated_at": "2027-01-01T21:09:00.837Z",
   "date_bj": "2027-01-02",
   "status": "ok"
 }
